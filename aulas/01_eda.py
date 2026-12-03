@@ -1,7 +1,7 @@
 import pandas as pd
 import plotly.express as px
 
-df = pd.read_csv('data/coffes_sales.csv')
+df = pd.read_csv('../data/coffes_sales.csv')
 df.head(10)
 
 #covert data
